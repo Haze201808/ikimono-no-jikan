@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<!-- 外部から読み込むのはGoogle Fontsだけ。スクリプトは同じオリジンのものに限る -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>生き物の時間</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@500;700;900&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header id="top">
+  <a class="brand" href="#">生き物の時間</a>
+  <p class="lead">地球の歴史を「紀」ごとの章に分け、その時代の主役になった生き物を見る。</p>
+  <nav id="timeline" aria-label="地質時代の紀"></nav>
+  <p class="scale-note">帯の幅は実際の長さに比例する。数字は何百万年前か(ICS国際年代層序表による)。</p>
+</header>
+
+<main id="main" tabindex="-1"></main>
+
+<footer>
+  <p>確からしさの目印 —
+    <span class="tag tag-established">定説</span> 研究者のあいだでほぼ合意がある
+    <span class="tag tag-likely">有力</span> 有力だが異論もある
+    <span class="tag tag-debated">諸説あり</span> まだ決着していない
+    <span class="tag tag-guess">推測</span> このページの作り手の推測・想像
+  </p>
+  <p>イラストは化石をもとにした簡略な想像図で、色や模様は分かっていない。</p>
+</footer>
+
+<script src="js/registry.js"></script>
+<script src="js/periods.js"></script>
+<script src="js/chapters/devonian.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
