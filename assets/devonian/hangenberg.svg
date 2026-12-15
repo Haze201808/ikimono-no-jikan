@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" role="img" aria-label="地層の模式図。デボン紀の層の上に黒い頁岩の層があり、その上が石炭紀">
+  <rect width="400" height="240" fill="#fffdf7"/>
+  <rect x="40" y="30" width="220" height="60" fill="#67A599"/>
+  <rect x="40" y="90" width="220" height="22" fill="#2b2620"/>
+  <rect x="40" y="112" width="220" height="98" fill="#CB8C37"/>
+  <g stroke="#211b10" stroke-width="1.5" fill="none"><rect x="40" y="30" width="220" height="180"/><path d="M40 90h220M40 112h220"/></g>
+  <g font-family="sans-serif" font-size="13" fill="#211b10">
+    <text x="272" y="64">石炭紀の地層</text>
+    <text x="272" y="106">黒い頁岩</text>
+    <text x="272" y="122" font-size="11">(酸素の乏しい海の跡)</text>
+    <text x="272" y="166">デボン紀の地層</text>
+    <text x="40" y="232" font-size="12">模式図。下ほど古い</text>
+  </g>
+</svg>

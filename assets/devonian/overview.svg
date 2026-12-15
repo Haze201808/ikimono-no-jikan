@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" role="img" aria-label="デボン紀の大陸配置の模式図">
+  <rect width="400" height="240" fill="#1d4e63"/>
+  <circle cx="200" cy="120" r="104" fill="#2f7391" stroke="#bfe0ea" stroke-width="2"/>
+  <path transform="translate(0 34)" d="M122 60c30-16 92-14 118 2 18 12 8 32-14 38-34 10-86 8-106-6-16-12-14-26 2-34z" fill="#c9a45c" stroke="#3a2a10" stroke-width="2"/>
+  <path transform="translate(200 150) scale(.82) translate(-196 -150) translate(0 36)" d="M120 150c10-22 48-30 82-26 36 4 66 18 70 36 4 18-24 34-62 38-40 4-80-6-90-22-4-8-4-18 0-26z" fill="#b98a3e" stroke="#3a2a10" stroke-width="2"/>
+  <path d="M96 120h208" stroke="#bfe0ea" stroke-width="1" stroke-dasharray="4 4"/>
+  <g font-family="sans-serif" font-weight="700" fill="#211b10">
+    <text x="184" y="114" font-size="15" text-anchor="middle">ユーラメリカ</text>
+    <text x="196" y="190" font-size="15" text-anchor="middle">ゴンドワナ</text>
+  </g>
+  <g font-family="sans-serif" fill="#e8f4f8" font-size="12">
+    <text x="306" y="124">赤道</text>
+    <text x="12" y="228">模式図。大陸の形と位置はおおまか</text>
+  </g>
+</svg>

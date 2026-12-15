@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" role="img" aria-label="カラモフィトンとアーケオプテリスの森の想像図">
+  <rect width="400" height="240" fill="#dfe9d2"/>
+  <path d="M0 196c80-8 160 4 240-2s120-6 160 0v48H0z" fill="#8a6a3a"/>
+  <g stroke="#2f3b1c" stroke-width="2">
+    <g transform="translate(70 0)">
+      <path d="M0 200V96" stroke-width="7" stroke="#5b4a2a"/>
+      <path d="M0 98l-26-30M0 98l-12-38M0 98l2-42M0 98l16-38M0 98l28-28" fill="none" stroke="#4f6b2a" stroke-width="4"/>
+    </g>
+    <g transform="translate(150 6)">
+      <path d="M0 194V100" stroke-width="6" stroke="#5b4a2a"/>
+      <path d="M0 102l-22-26M0 102l-8-34M0 102l10-32M0 102l24-24" fill="none" stroke="#4f6b2a" stroke-width="4"/>
+    </g>
+    <g transform="translate(290 0)">
+      <path d="M0 200V40" stroke-width="10" stroke="#5b4a2a"/>
+      <path d="M0 200c-14 6-30 10-44 8M0 200c14 6 30 10 46 8M0 200c-4 8-10 14-18 18" fill="none" stroke="#5b4a2a" stroke-width="4"/>
+      <path d="M-50 80h100l-50-50zM-60 120h120l-60-50zM-66 160h132l-66-52z" fill="#5f8a36"/>
+    </g>
+  </g>
+  <g font-family="sans-serif" fill="#211b10" font-size="12" font-weight="700">
+    <text x="40" y="54">カラモフィトン</text>
+    <text x="246" y="24">アーケオプテリス</text>
+  </g>
+  <text x="12" y="232" font-family="sans-serif" fill="#fffdf7" font-size="12">想像図。大きさの比は正確ではない</text>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" role="img" aria-label="水中を進むアカントステガの想像図">
+  <rect width="400" height="240" fill="#4f8a8b"/>
+  <path d="M0 200c100-10 200 0 400-6v46H0z" fill="#7f6a44"/>
+  <path d="M30 90c40-20 60 10 90 0s50-20 80-6" stroke="#9cc7c4" stroke-width="2" fill="none"/>
+  <g stroke="#211b10" stroke-width="2.5">
+    <path d="M60 140c10-16 40-24 80-24 70 0 140 8 200 20-50 10-130 16-200 14-40 0-70-2-80-10z" fill="#8a7d4c"/>
+    <path d="M250 128c30-16 70-14 110 0-30 14-70 16-110 10z" fill="#a39361" opacity=".9"/>
+    <path d="M120 148l-10 30M190 150l-6 30" stroke-width="6" stroke="#6f6339"/>
+  </g>
+  <g stroke="#211b10" stroke-width="1.6">
+    <path d="M110 178l-12 6M110 178l-10 8M110 178l-7 10M110 178l-3 11M110 178l1 11M110 178l5 10M110 178l8 8M110 178l10 5"/>
+    <path d="M184 180l-12 6M184 180l-10 8M184 180l-7 10M184 180l-3 11M184 180l1 11M184 180l5 10M184 180l8 8"/>
+  </g>
+  <circle cx="82" cy="132" r="4" fill="#fffdf7" stroke="#211b10"/>
+  <g font-family="sans-serif" font-size="12" fill="#211b10">
+    <text x="70" y="214" font-weight="700" fill="#fffdf7">前脚の指は8本</text>
+    <text x="262" y="112" font-weight="700">ひれのついた尾</text>
+    <text x="12" y="234" fill="#fffdf7">想像図。体の色は分かっていない</text>
+  </g>
+</svg>
