@@ -1,0 +1,7 @@
+# 公開フォルダをリポジトリ直下にしているため、配信しないものをここで除く。
+.git
+.github
+.assetsignore
+wrangler.jsonc
+node_modules
+.wrangler

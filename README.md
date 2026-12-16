@@ -17,7 +17,7 @@ python3 -m http.server 8000
 `index.html` をファイルとして直接開くと、ブラウザによっては Content-Security-Policy の `'self'` が効かずスクリプトが読み込まれないため、サーバー経由で開く。
 GitHub Pages にそのまま置いても動く(静的ファイルのみ)。
 
-公開は Cloudflare Pages で行う(予定の独自ドメインは `life.haze-lab.com`)。ビルドコマンドは空、出力ディレクトリはリポジトリの直下(`/`)にする。`main` に変更が入ると自動で公開される。
+公開は Cloudflare Workers(静的アセット)で行い、独自ドメインは `life.haze-lab.com` である。設定は `wrangler.jsonc` にあり、Workerの名前は `name`(`ikimono-no-jikan`)と同じにする。ビルドコマンドは空、デプロイコマンドは `npx wrangler deploy`。リポジトリ直下を公開するので、配信しないファイルは `.assetsignore` に書く。`main` に変更が入ると自動で公開される。
 
 - 上の帯は顕生代の12の紀で、幅は実際の長さに比例する。色の濃い紀が章のある紀である。
 - 章の中では「前へ / 次へ」か左右の矢印キーで場面を移る。物差しの丸を押すと、その場面へ飛ぶ。
@@ -64,7 +64,7 @@ node scripts/validate-chapters.mjs
 
 - 文字はすべて `textContent` で画面に入れ、`innerHTML` は使わない。
 - Content-Security-Policy で、スクリプトは同じオリジンのものだけを許可している。外部から読み込むのは Google Fonts だけである。
-- 公開時のレスポンスヘッダー(CSP、HSTS など)は `_headers` に書いてあり、Cloudflare Pages が読む。CSP は `index.html` の meta と `_headers` の両方にあり、ブラウザは両方を満たすものだけを許可するので、変えるときは両方を直す。
+- 公開時のレスポンスヘッダー(CSP、HSTS など)は `_headers` に書いてあり、Cloudflare が読む。CSP は `index.html` の meta と `_headers` の両方にあり、ブラウザは両方を満たすものだけを許可するので、変えるときは両方を直す。
 - 出典リンクは `rel="noopener noreferrer"` で開く。
 - GitHub Actions のワークフローは `contents: read` だけの権限で動く。
 - シークレットや APIキーは使っていない。
