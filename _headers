@@ -1,0 +1,18 @@
+# Cloudflare Pages が読むレスポンスヘッダーの設定である(このファイル自体は配信されない)。
+# 書式: https://developers.cloudflare.com/pages/configuration/headers/
+
+/*
+  # CSP は index.html の meta と同じ内容に、meta では指定できない frame-ancestors などを足したもの。
+  # ヘッダーと meta の両方がある場合、ブラウザは両方を満たすものだけを許可する。どちらかを緩めるときは両方を直す。
+  # 注意(セキュリティ): Cloudflare Web Analytics などスクリプトを差し込む機能を有効にすると、この CSP で止まる。
+  Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'; upgrade-insecure-requests
+  Strict-Transport-Security: max-age=31536000
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: no-referrer
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=()
+  Cross-Origin-Opener-Policy: same-origin
+  X-Frame-Options: DENY
+
+# 確認用の *.pages.dev のURLは検索エンジンに載せない(本番は独自ドメインのほう)。
+https://:project.pages.dev/*
+  X-Robots-Tag: noindex
